@@ -1,5 +1,4 @@
 import numpy as np
-import pytest
 
 from roadside_headway.headway.trajectory import compute_speed, extrapolate_constant_velocity, smooth_positions
 

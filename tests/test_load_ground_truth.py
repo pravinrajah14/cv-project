@@ -1,4 +1,3 @@
-import pandas as pd
 import pytest
 
 from roadside_headway.evaluation.ngsim_gt import load_ground_truth
